@@ -71,17 +71,18 @@ export default function SellYourLotPage() {
         eyebrow="Inner-city lots"
         title="Sell your inner-city lot to a Calgary builder."
         description="If you own an older home on a 50' lot in an inner-city Calgary community, your land may be worth more to a builder than your house is to a family buyer. I work with local builders who are actively looking for lots, and I can tell you what yours is likely worth before you decide anything."
-      />
+      >
+        <div className="button-row" data-analytics-location="lot_hero">
+          <a className="button button-primary" href="#lot-evaluation">
+            What&apos;s my lot worth?
+          </a>
+          <a className="button button-secondary" href={SITE.phoneHref}>
+            Call or text {SITE.phoneDisplay}
+          </a>
+        </div>
+      </PageHero>
       <section className="section-tight">
-        <div className="container stack">
-          <div className="button-row" data-analytics-location="lot_hero">
-            <a className="button button-primary" href="#lot-evaluation">
-              What&apos;s my lot worth?
-            </a>
-            <a className="button button-secondary" href={SITE.phoneHref}>
-              Call or text {SITE.phoneDisplay}
-            </a>
-          </div>
+        <div className="container">
           <Image
             src={LOT_PHOTO}
             alt="Aerial view of an inner-city Calgary lot outlined in red"
