@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   internalAnalyticsPath,
+  isAdminPath,
   linkAnalyticsEvent,
 } from "@/lib/analytics";
 
@@ -60,5 +61,19 @@ describe("linkAnalyticsEvent", () => {
         isCta: false,
       }),
     ).toBeNull();
+  });
+});
+
+describe("isAdminPath", () => {
+  it("matches the admin dashboard and its sub-pages", () => {
+    expect(isAdminPath("/admin")).toBe(true);
+    expect(isAdminPath("/admin/market-updates/123")).toBe(true);
+  });
+
+  it("does not match public pages or lookalike paths", () => {
+    expect(isAdminPath("/")).toBe(false);
+    expect(isAdminPath("/market-updates/admin-tips")).toBe(false);
+    expect(isAdminPath("/administration")).toBe(false);
+    expect(isAdminPath(null)).toBe(false);
   });
 });

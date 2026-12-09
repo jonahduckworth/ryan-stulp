@@ -5,6 +5,11 @@ import {
 } from "@/lib/data/public";
 import { SITE } from "@/lib/site";
 
+// Publishing already calls revalidatePath("/sitemap.xml"), but the live
+// sitemap stayed frozen at its build-time copy. Regenerate it at least
+// hourly so new articles and archived listings are picked up regardless.
+export const revalidate = 3600;
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPaths = [
     "",
