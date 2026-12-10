@@ -18,6 +18,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/buying-calgary",
     "/selling-calgary",
     "/home-evaluation",
+    "/sell-your-lot-calgary",
     "/commercial-real-estate-calgary",
     "/real-estate-investing-calgary",
     "/rural-real-estate-calgary",
