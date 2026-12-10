@@ -64,11 +64,11 @@ export default async function HomePage() {
               pressure.
             </p>
             <div className="button-row" data-analytics-location="home_hero">
-              <Link className="button button-primary" href="/contact">
-                Tell Ryan your goal
+              <Link className="button button-primary" href="/home-evaluation">
+                What&apos;s my home worth?
               </Link>
-              <Link className="button button-secondary" href="/listings">
-                Explore listings
+              <Link className="button button-secondary" href="/contact">
+                Tell Ryan your goal
               </Link>
             </div>
             <a
