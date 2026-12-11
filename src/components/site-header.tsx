@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Phone } from "lucide-react";
 import { NAV_ITEMS, type PublicSiteIdentity } from "@/lib/site";
 import { MobileNav } from "@/components/mobile-nav";
 
@@ -30,11 +31,30 @@ export function SiteHeader({ identity }: { identity: PublicSiteIdentity }) {
                 {item.label}
               </Link>
             ))}
+            <a
+              className="header-phone"
+              href={identity.phoneHref}
+              data-analytics-event="phone_click"
+            >
+              <Phone aria-hidden="true" size={16} strokeWidth={2.4} />
+              {identity.phoneDisplay}
+            </a>
             <Link className="button button-primary" href="/contact">
               Start a conversation
             </Link>
           </nav>
-          <MobileNav />
+          <div className="mobile-actions">
+            <a
+              className="button button-primary header-call"
+              href={identity.phoneHref}
+              aria-label={`Call Ryan at ${identity.phoneDisplay}`}
+              data-analytics-event="phone_click"
+            >
+              <Phone aria-hidden="true" size={16} strokeWidth={2.4} />
+              Call
+            </a>
+            <MobileNav />
+          </div>
         </div>
       </header>
     </>

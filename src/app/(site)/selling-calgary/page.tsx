@@ -50,6 +50,13 @@ export default function SellingPage() {
             <Link className="button button-primary" href="/home-evaluation">
               Request a home evaluation
             </Link>
+            <p>
+              Own an older home on an inner-city lot?{" "}
+              <Link href="/sell-your-lot-calgary">
+                See what a builder would pay for your lot
+              </Link>
+              .
+            </p>
           </div>
         </div>
       </section>
