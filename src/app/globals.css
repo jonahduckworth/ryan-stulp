@@ -387,6 +387,22 @@ p {
   font-size: 0.86rem;
 }
 
+.hero-proof {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.hero-deals {
+  margin: 0;
+  grid-template-columns: auto auto;
+}
+
+.hero-deals:hover {
+  border-color: var(--line);
+  background: rgb(255 255 255 / 0.72);
+}
+
 .hero-review .hero-review-link {
   color: var(--signal-dark);
   font-weight: 800;

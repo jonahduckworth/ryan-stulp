@@ -3,8 +3,14 @@ export const GOOGLE_REVIEW_PROFILE_URL =
 
 export const GOOGLE_REVIEW_SUMMARY = {
   rating: 4.9,
-  count: 34,
-  verifiedOn: "November 1, 2026",
+  count: 40,
+  verifiedOn: "December 11, 2026",
+} as const;
+
+/** Ryan's own count of closed deals (MLS and private sales), approved by Ryan. */
+export const TRACK_RECORD = {
+  dealsLabel: "30+",
+  year: 2026,
 } as const;
 
 export const FEATURED_TESTIMONIALS = [
@@ -67,5 +73,17 @@ export const FEATURED_TESTIMONIALS = [
     rating: 5,
     quote:
       "Ryan was amazing. Knowledgeable about every area we viewed and helped us get the perfect home!",
+  },
+  {
+    author: "Cameron Ho",
+    rating: 5,
+    quote:
+      "Ryan was fantastic to work with! He was professional, knowledgeable, responsive, and made the entire process run very smoothly in finding my next home. He was always available to answer questions, and provided great guidance every step of the way.",
+  },
+  {
+    author: "Nawar Alshamo",
+    rating: 5,
+    quote:
+      "What stood out the most was his honesty and patience, he never pushed me into anything, but instead guided me with clear advice so I could make the best decision. Ryan handled every step with great care and made what could have been a stressful process feel smooth and easy.",
   },
 ] as const;
