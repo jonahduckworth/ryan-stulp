@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { PublicSiteIdentity } from "@/lib/site";
+import { SITE, type PublicSiteIdentity } from "@/lib/site";
 
 export function SiteFooter({ identity }: { identity: PublicSiteIdentity }) {
   return (
@@ -42,6 +42,9 @@ export function SiteFooter({ identity }: { identity: PublicSiteIdentity }) {
           <Link href="/contact">Contact</Link>
           <a href={identity.facebook} rel="noreferrer" target="_blank">
             Facebook
+          </a>
+          <a href={SITE.linkedin} rel="noreferrer" target="_blank">
+            LinkedIn
           </a>
           {identity.bookingUrl ? (
             <a href={identity.bookingUrl} rel="noreferrer" target="_blank">

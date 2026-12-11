@@ -7,6 +7,7 @@ export const SITE = {
   phoneHref: "tel:+15878391432",
   email: "ryanstulp@gmail.com",
   facebook: "https://www.facebook.com/ryanstulprealtor",
+  linkedin: "https://www.linkedin.com/in/ryanstulp/",
   brokerage: "The Real Estate District",
   licensedName: "Ryan Andrew Stulp",
   address: "#375 7220 Fisher St SE, Calgary, AB T2H 2H8",
