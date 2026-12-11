@@ -109,7 +109,7 @@ export function ServiceDetailPage({
       </section>
       <section className="section surface">
         <div className="container stack">
-          <span className="eyebrow">What Ryan helps you evaluate</span>
+          <span className="eyebrow">What I help you evaluate</span>
           <div className="service-point-grid">
             {points.map((point, index) => (
               <article className="service-point" key={point.title}>

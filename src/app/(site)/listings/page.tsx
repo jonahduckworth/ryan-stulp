@@ -41,7 +41,7 @@ export default async function ListingsPage() {
       <PageHero
         eyebrow="Listings"
         title="Current properties and opportunities."
-        description="Explore Ryan's active, pending, and recently sold properties. If nothing here matches, share your criteria. The right opportunity may not be public yet."
+        description="Explore my active, pending, and recently sold properties. If nothing here matches, share your criteria. The right opportunity may not be public yet."
       />
       <section className="section surface">
         <div className="container">
@@ -52,8 +52,8 @@ export default async function ListingsPage() {
               <span className="eyebrow">No public inventory right now</span>
               <h3>New listings can be added here at any time.</h3>
               <p className="lede">
-                Ryan&apos;s admin dashboard is ready for properties as they come
-                to market. In the meantime, tell him what you need.
+                New properties will appear here as they come to market. In the
+                meantime, tell me what you need.
               </p>
               <Link className="button button-primary" href="/contact">
                 Share your criteria
@@ -72,13 +72,13 @@ export default async function ListingsPage() {
           </div>
           <div className="prose">
             <p>
-              Public listings are only one part of a useful search. Ryan can help
+              Public listings are only one part of a useful search. I can help
               you compare residential, commercial, investment, and rural
               opportunities across Calgary and surrounding communities.
             </p>
             <p>
               Share the property type, area, timing, and trade-offs that matter
-              to you. That gives Ryan a better starting point than a long list of
+              to you. That gives me a better starting point than a long list of
               links.
             </p>
             <div className="button-row">

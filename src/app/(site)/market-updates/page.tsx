@@ -46,7 +46,7 @@ export default async function MarketUpdatesPage() {
       <PageHero
         eyebrow="Market updates"
         title="Calgary market context, without the sales pitch."
-        description="Ryan breaks down the numbers, explains what is actually changing, and connects the broader market to the decisions buyers, sellers, and investors are making."
+        description="I break down the numbers, explain what is actually changing, and connects the broader market to the decisions buyers, sellers, and investors are making."
       />
       <section className="section surface">
         <div className="container">
@@ -59,7 +59,7 @@ export default async function MarketUpdatesPage() {
           ) : (
             <div className="empty-state">
               <span className="eyebrow">Updates are coming</span>
-              <h2>Ryan is preparing his first market perspective.</h2>
+              <h2>My first market perspective is on the way.</h2>
               <p className="lede">
                 In the meantime, ask about the neighbourhood, property type,
                 or price range that matters to you.
@@ -87,7 +87,7 @@ export default async function MarketUpdatesPage() {
             </p>
             <p>
               Use these updates to understand the direction of the market, then
-              talk to Ryan about the details behind your decision.
+              talk to me about the details behind your decision.
             </p>
           </div>
         </div>

@@ -126,7 +126,7 @@ export function ListingExplorer({ listings }: { listings: Listing[] }) {
       ) : (
         <div className="listing-filter-empty">
           <h2>No properties match those filters.</h2>
-          <p>Clear the filters or tell Ryan what you are looking for.</p>
+          <p>Clear the filters or tell me what you are looking for.</p>
         </div>
       )}
     </div>

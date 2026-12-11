@@ -12,45 +12,45 @@ export const metadata: Metadata = {
 const INQUIRY_TYPES = {
   listing: {
     eyebrow: "Listing inquiry received",
-    title: "Ryan has the property and your question.",
+    title: "I have the property and your question.",
     description:
-      "Ryan will review the listing details and follow up personally with availability and the clearest next step.",
+      "I will review the listing details and follow up personally with availability and the clearest next step.",
   },
   "home-evaluation": {
     eyebrow: "Evaluation request received",
-    title: "Your property details are with Ryan.",
+    title: "Thanks. I have your property details.",
     description:
-      "Ryan will review what you shared and follow up with a practical starting point for value, timing, and preparation.",
+      "I will review what you shared and follow up with a practical starting point for value, timing, and preparation.",
   },
   buy: {
     eyebrow: "Buyer inquiry received",
     title: "Your search starts with a real conversation.",
     description:
-      "Ryan will follow up personally to understand your criteria, timing, and the decisions in front of you.",
+      "I will follow up personally to understand your criteria, timing, and the decisions in front of you.",
   },
   sell: {
     eyebrow: "Seller inquiry received",
-    title: "Ryan has your selling goals.",
+    title: "Thanks. I have your selling goals.",
     description:
-      "Ryan will follow up personally to discuss timing, positioning, and the next useful step for your property.",
+      "I will follow up personally to discuss timing, positioning, and the next useful step for your property.",
   },
   invest: {
     eyebrow: "Investment inquiry received",
-    title: "Ryan has the opportunity you are considering.",
+    title: "Thanks. I have the opportunity you are considering.",
     description:
-      "Ryan will follow up personally to understand your criteria and help evaluate the next move.",
+      "I will follow up personally to understand your criteria and help evaluate the next move.",
   },
   commercial: {
     eyebrow: "Commercial inquiry received",
-    title: "Your commercial real estate question is with Ryan.",
+    title: "Thanks. I have your commercial real estate question.",
     description:
-      "Ryan will follow up personally to understand the property, business need, and timing.",
+      "I will follow up personally to understand the property, business need, and timing.",
   },
   general: {
     eyebrow: "Message received",
     title: "Thanks for reaching out.",
     description:
-      "Ryan will read your message and follow up personally with a clear next step.",
+      "I will read your message and follow up personally with a clear next step.",
   },
 } as const;
 
@@ -78,8 +78,8 @@ export default async function ThankYouPage({
           <div className="next-steps">
             <h2>What happens next</h2>
             <ol>
-              <li>Ryan reviews the information you shared.</li>
-              <li>He contacts you directly, with no call centre or bulk mailing list.</li>
+              <li>I review the information you shared.</li>
+              <li>I contact you directly, with no call centre or bulk mailing list.</li>
               <li>You decide together whether a call, meeting, or property visit is useful.</li>
             </ol>
           </div>

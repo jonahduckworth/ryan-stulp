@@ -17,7 +17,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About Ryan"
         title="Direct advice. Serious follow-through."
-        description="Ryan helps buyers, sellers, investors, builders, and commercial clients understand the opportunity, the risk, and the market before they make a move."
+        description="I help buyers, sellers, investors, builders, and commercial clients understand the opportunity, the risk, and the market before they make a move."
       />
       <section className="section">
         <div className="container split-grid">
@@ -34,13 +34,13 @@ export default function AboutPage() {
             <span className="eyebrow">The person behind the process</span>
             <h2>Built around communication and accountability.</h2>
             <p>
-              Ryan is licensed in Alberta for residential, commercial, and rural
-              real estate. His approach is market-focused and education-first:
+              I am licensed in Alberta for residential, commercial, and rural
+              real estate. My approach is market-focused and education-first:
               explain what the data says, be candid about the risk, and give
               people room to make the right decision without pressure.
             </p>
             <p>
-              He supports first-time and repeat buyers, homeowners preparing to
+              I work with first-time and repeat buyers, homeowners preparing to
               sell, growing families, investors, builders, developers, rural
               clients, and commercial decision makers. That range matters: every
               property is different, but good representation always starts with
@@ -52,7 +52,7 @@ export default function AboutPage() {
               <h3>Confidence comes from clarity, not pressure.</h3>
               <p>
                 A real estate decision can shape a family&apos;s next chapter, a
-                business plan, or years of financial choices. Ryan&apos;s role is
+                business plan, or years of financial choices. My role is
                 to make the trade-offs understandable and help clients choose
                 what fits, even when the best move is to wait or walk away.
               </p>

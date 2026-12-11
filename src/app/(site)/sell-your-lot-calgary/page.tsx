@@ -250,7 +250,7 @@ export default function SellYourLotPage() {
           <div className="prose">
             <h2>Find out what your lot is worth.</h2>
             <p>
-              Free, no obligation. Call or text Ryan at{" "}
+              Free, no obligation. Call or text me at{" "}
               <a href={SITE.phoneHref}>{SITE.phoneDisplay}</a>, or share the
               address and what you know about the lot (width, zoning, your
               timing) and I&apos;ll come back with both numbers.

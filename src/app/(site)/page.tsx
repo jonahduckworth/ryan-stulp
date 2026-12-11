@@ -148,9 +148,9 @@ export default async function HomePage() {
               Market knowledge, without the sales pressure.
             </h2>
             <p className="lede">
-              Ryan&apos;s job is not to talk you into a move. It is to help you
-              understand the market, compare the trade-offs, and decide what
-              makes sense for you.
+              My job is not to talk you into a move. It is to help you understand
+              the market, compare the trade-offs, and decide what makes sense
+              for you.
             </p>
             <p>
               Whether the right answer is to move quickly, adjust the plan, wait,
@@ -312,8 +312,8 @@ export default async function HomePage() {
               <span className="eyebrow">Inventory is being prepared</span>
               <h3>No public listings are posted right now.</h3>
               <p className="lede">
-                Listings can change quickly. Tell Ryan what you&apos;re looking
-                for and he&apos;ll help you find relevant opportunities.
+                Listings can change quickly. Tell me what you&apos;re looking for
+                and I&apos;ll help you find relevant opportunities.
               </p>
               <Link className="button button-primary" href="/contact">
                 Share what you need
@@ -333,8 +333,8 @@ export default async function HomePage() {
               <div>
                 <h3>Start with the goal</h3>
                 <p>
-                  Ryan listens for your timing, constraints, and definition of a
-                  good outcome before recommending a route.
+                  I listen for your timing, constraints, and definition of a good
+                  outcome before recommending a route.
                 </p>
               </div>
             </article>
@@ -353,8 +353,8 @@ export default async function HomePage() {
               <div>
                 <h3>Move with confidence</h3>
                 <p>
-                  Ryan keeps the details organized, communicates directly, and
-                  stays accountable through possession and beyond.
+                  I keep the details organized, communicate directly, and stay
+                  accountable through possession and beyond.
                 </p>
               </div>
             </article>

@@ -57,7 +57,7 @@ export function resolveSiteIdentity(
       settings?.homepage_title || "Make your next move with clarity.",
     homepageDescription:
       settings?.homepage_description ||
-      "Whether you're buying your first home, selling, investing, or planning a development, Ryan gives you a clear read on the market and a practical path forward.",
+      "Whether you're buying your first home, selling, investing, or planning a development, I give you a clear read on the market and a practical path forward.",
   };
 }
 
