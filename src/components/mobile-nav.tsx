@@ -34,6 +34,7 @@ function MobileNavMenu() {
               {item.label}
             </Link>
           ))}
+          <Link href="/first-time-home-buyer-calgary">First-time buyers</Link>
           <Link href="/commercial-real-estate-calgary">Commercial</Link>
           <Link href="/real-estate-investing-calgary">Investing</Link>
           <Link href="/rural-real-estate-calgary">Rural</Link>

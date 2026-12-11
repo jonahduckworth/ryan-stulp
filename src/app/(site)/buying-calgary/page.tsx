@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { FaqSection } from "@/components/faq-section";
 import { InlineTestimonial } from "@/components/inline-testimonial";
@@ -93,7 +94,12 @@ export default function BuyingPage() {
             <h2 className="section-title">Tell me what a good purchase looks like.</h2>
             <p className="lede">
               You do not need to have everything figured out. Share what you know
-              now and I can help organize the next steps.
+              now and I can help organize the next steps. Buying for the first
+              time? Start with my{" "}
+              <Link href="/first-time-home-buyer-calgary">
+                first-time home buyer guide
+              </Link>
+              .
             </p>
           </div>
           <LeadForm

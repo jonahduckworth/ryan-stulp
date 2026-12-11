@@ -28,6 +28,7 @@ export function SiteFooter({ identity }: { identity: PublicSiteIdentity }) {
           <Link href="/listings">Listings</Link>
           <Link href="/market-updates">Market updates</Link>
           <Link href="/buying-calgary">Buying in Calgary</Link>
+          <Link href="/first-time-home-buyer-calgary">First-time home buyers</Link>
           <Link href="/selling-calgary">Selling in Calgary</Link>
           <Link href="/home-evaluation">Home evaluation</Link>
           <Link href="/sell-your-lot-calgary">Sell your inner-city lot</Link>
