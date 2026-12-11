@@ -1901,11 +1901,18 @@ p {
     inset: 8% -4% 0 4%;
   }
 
+  .hero-portrait {
+    min-height: min(92vw, 420px);
+  }
+
+  .hero-portrait img {
+    object-position: 50% 12%;
+  }
+
   .portrait-frame::after {
     inset: 1rem 0 -1rem 1rem;
   }
 
-  .trust-grid,
   .pathways,
   .listing-grid,
   .market-update-grid,
@@ -1916,12 +1923,24 @@ p {
   }
 
   .trust-item {
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
+    padding: 1.15rem 0.85rem;
   }
 
-  .trust-item:last-child {
-    border-bottom: 0;
+  .trust-item:nth-child(odd) {
+    border-right: 1px solid var(--line);
+  }
+
+  .trust-item strong {
+    font-size: 1.25rem;
+  }
+
+  .trust-item span {
+    font-size: 0.82rem;
+  }
+
+  /* On phones the hero already shows Ryan's photo; skip the second large portrait. */
+  .personal-portrait {
+    display: none;
   }
 
   .path-card {
