@@ -14,6 +14,7 @@ import { resolveSiteIdentity } from "@/lib/site";
 import {
   GOOGLE_REVIEW_PROFILE_URL,
   GOOGLE_REVIEW_SUMMARY,
+  TRACK_RECORD,
 } from "@/lib/testimonials";
 
 export default async function HomePage() {
@@ -71,18 +72,24 @@ export default async function HomePage() {
                 Tell Ryan your goal
               </Link>
             </div>
-            <a
-              className="hero-review"
-              href={GOOGLE_REVIEW_PROFILE_URL}
-              target="_blank"
-              rel="noreferrer"
-              aria-label={`${GOOGLE_REVIEW_SUMMARY.rating} out of 5 from ${GOOGLE_REVIEW_SUMMARY.count} Google reviews`}
-              data-analytics-event="google_reviews_click"
-            >
-              <strong>{GOOGLE_REVIEW_SUMMARY.rating} / 5</strong>
-              <span>{GOOGLE_REVIEW_SUMMARY.count} Google reviews</span>
-              <span className="hero-review-link">Read reviews</span>
-            </a>
+            <div className="hero-proof">
+              <a
+                className="hero-review"
+                href={GOOGLE_REVIEW_PROFILE_URL}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`${GOOGLE_REVIEW_SUMMARY.rating} out of 5 from ${GOOGLE_REVIEW_SUMMARY.count} Google reviews`}
+                data-analytics-event="google_reviews_click"
+              >
+                <strong>{GOOGLE_REVIEW_SUMMARY.rating} / 5</strong>
+                <span>{GOOGLE_REVIEW_SUMMARY.count} Google reviews</span>
+                <span className="hero-review-link">Read reviews</span>
+              </a>
+              <p className="hero-review hero-deals">
+                <strong>{TRACK_RECORD.dealsLabel}</strong>
+                <span>deals closed in {TRACK_RECORD.year}</span>
+              </p>
+            </div>
           </div>
           <div className="hero-portrait">
             <Image
