@@ -72,6 +72,12 @@ export default async function HomePage() {
                 Tell Ryan your goal
               </Link>
             </div>
+            <p className="hero-call">
+              Prefer to talk? Call or text{" "}
+              <a href={identity.phoneHref} data-analytics-event="phone_click">
+                {identity.phoneDisplay}
+              </a>
+            </p>
             <div className="hero-proof">
               <a
                 className="hero-review"
@@ -265,6 +271,17 @@ export default async function HomePage() {
               <strong>Explore rural guidance →</strong>
             </Link>
           </div>
+          <Link className="area-feature" href="/sell-your-lot-calgary">
+            <div>
+              <span className="eyebrow">Inner-city lots</span>
+              <h3>Own an older home on a good lot?</h3>
+            </div>
+            <p>
+              Builders are paying for inner-city lots across Calgary. Find out
+              what yours is worth to a builder, and have them compete for it.
+            </p>
+            <strong>See what your lot is worth →</strong>
+          </Link>
           <Link className="area-feature" href="/calgary-areas">
             <div>
               <span className="eyebrow">Calgary and area</span>

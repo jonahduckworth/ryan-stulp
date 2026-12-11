@@ -62,6 +62,12 @@ export default function RealEstateInvestingPage() {
       ]}
       relatedLinks={[
         {
+          href: "/sell-your-lot-calgary",
+          label: "Inner-city lots for builders",
+          description:
+            "What builders pay for 50' inner-city lots, and how to have them compete.",
+        },
+        {
           href: "/commercial-real-estate-calgary",
           label: "Commercial real estate",
           description:
