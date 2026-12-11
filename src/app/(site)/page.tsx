@@ -10,7 +10,7 @@ import {
   getPublishedMarketUpdates,
   getPublicSiteSettings,
 } from "@/lib/data/public";
-import { resolveSiteIdentity } from "@/lib/site";
+import { SITE, resolveSiteIdentity } from "@/lib/site";
 import {
   GOOGLE_REVIEW_PROFILE_URL,
   GOOGLE_REVIEW_SUMMARY,
@@ -40,6 +40,7 @@ export default async function HomePage() {
           telephone: identity.phoneDisplay,
           email: identity.email,
           areaServed: "Calgary and surrounding area, Alberta",
+          sameAs: [identity.facebook, SITE.linkedin, GOOGLE_REVIEW_PROFILE_URL],
           address: {
             "@type": "PostalAddress",
             streetAddress: "#375 7220 Fisher St SE",
