@@ -18,7 +18,7 @@ export default function SellingPage() {
       <PageHero
         eyebrow="Selling in Calgary"
         title="Price with evidence. Launch with purpose."
-        description="Ryan builds the sale around your property, timing, and next move, from the first pricing conversation through conditions and possession."
+        description="I build the sale around your property, timing, and next move, from the first pricing conversation through conditions and possession."
       />
       <section className="section">
         <div className="container intro-grid">
@@ -34,7 +34,7 @@ export default function SellingPage() {
               evaluated.
             </p>
             <p>
-              Ryan gives you a direct read on those decisions. The plan may
+              I give you a direct read on those decisions. The plan may
               include preparation priorities, professional presentation,
               digital distribution, showing feedback, and adjustments based on
               the market&apos;s real response.
@@ -74,7 +74,7 @@ export default function SellingPage() {
           {
             question: "Do I need to renovate before selling?",
             answer:
-              "Not automatically. Ryan can help separate work that may support the sale from work that could cost time or money without a useful return.",
+              "Not automatically. I can help you separate work that may support the sale from work that could cost time or money without a useful return.",
           },
           {
             question: "How is an asking price chosen?",

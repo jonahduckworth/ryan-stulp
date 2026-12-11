@@ -46,9 +46,9 @@ export function NewsletterSignup() {
     <section className="newsletter-signup" aria-labelledby="newsletter-title">
       <div className="newsletter-signup-copy">
         <p className="eyebrow">Stay current</p>
-        <h2 id="newsletter-title">Get Ryan&apos;s market updates by email.</h2>
+        <h2 id="newsletter-title">Get my market updates by email.</h2>
         <p>
-          Clear Calgary-area real estate context when Ryan publishes something
+          Clear Calgary-area real estate context when I publish something
           worth knowing. Unsubscribe anytime.
         </p>
       </div>

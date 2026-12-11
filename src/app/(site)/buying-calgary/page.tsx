@@ -18,7 +18,7 @@ export default function BuyingPage() {
       <PageHero
         eyebrow="Buying in Calgary"
         title="Search with context. Offer with confidence."
-        description="A good purchase is more than finding a property you like. Ryan helps you define the right search, understand value, and make a decision that still works after the excitement settles."
+        description="A good purchase is more than finding a property you like. I help you define the right search, understand value, and make a decision that still works after the excitement settles."
       />
       <section className="section">
         <div className="container stack">
@@ -72,17 +72,17 @@ export default function BuyingPage() {
           {
             question: "When should I contact Ryan if I am not pre-approved yet?",
             answer:
-              "You can reach out early. Ryan can help clarify the search, timing, and questions to bring to a mortgage professional before you begin viewing seriously.",
+              "You can reach out early. I can help clarify the search, timing, and questions to bring to a mortgage professional before you begin viewing seriously.",
           },
           {
             question: "Does Ryan work with first-time buyers and investors?",
             answer:
-              "Yes. Ryan works with first-time buyers, experienced buyers, and investors across residential, rural, commercial, and development opportunities.",
+              "Yes. I work with first-time buyers, experienced buyers, and investors across residential, rural, commercial, and development opportunities.",
           },
           {
             question: "Can Ryan help outside Calgary?",
             answer:
-              "Ryan serves Calgary and surrounding communities. Share the location you are considering so he can confirm whether it fits his service area.",
+              "I serve Calgary and surrounding communities. Share the location you are considering so I can confirm whether it fits my service area.",
           },
         ]}
       />
@@ -90,10 +90,10 @@ export default function BuyingPage() {
         <div className="container split-grid">
           <div className="stack">
             <span className="eyebrow">Start here</span>
-            <h2 className="section-title">Tell Ryan what a good purchase looks like.</h2>
+            <h2 className="section-title">Tell me what a good purchase looks like.</h2>
             <p className="lede">
               You do not need to have everything figured out. Share what you know
-              now and Ryan can help organize the next steps.
+              now and I can help organize the next steps.
             </p>
           </div>
           <LeadForm

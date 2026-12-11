@@ -13,13 +13,13 @@ export default function RealEstateInvestingPage() {
     <ServiceDetailPage
       eyebrow="Real estate investing in Calgary"
       title="Make the property answer to the strategy."
-      description="Ryan helps investors compare Calgary-area opportunities with a clear view of the property, market context, intended use, time horizon, and risks that could change the outcome."
+      description="I help investors compare Calgary-area opportunities with a clear view of the property, market context, intended use, time horizon, and risks that could change the outcome."
       serviceType="Calgary real estate investment services"
       servicePath="/real-estate-investing-calgary"
       introTitle="An attractive listing is not automatically a sound investment."
       intro={[
         "A useful investment search begins with the objective: income, improvement, redevelopment, long-term appreciation, business use, or another clearly defined outcome. That objective determines which numbers and property characteristics deserve the most attention.",
-        "Ryan helps gather the real estate evidence, compare alternatives, and keep assumptions visible. Financial, tax, legal, and construction conclusions remain with the appropriate professional advisors.",
+        "I help gather the real estate evidence, compare alternatives, and keep assumptions visible. Financial, tax, legal, and construction conclusions remain with the appropriate professional advisors.",
       ]}
       points={[
         {
@@ -47,12 +47,12 @@ export default function RealEstateInvestingPage() {
         {
           question: "Does Ryan provide investment returns or tax advice?",
           answer:
-            "No. Ryan provides real estate representation and property-market context. Return projections, financing, tax, legal, and accounting advice should be verified with the appropriate professionals.",
+            "No. I provide real estate representation and property-market context. Return projections, financing, tax, legal, and accounting advice should be verified with the appropriate professionals.",
         },
         {
           question: "Can Ryan help with residential and commercial investments?",
           answer:
-            "Yes. Ryan works across residential, commercial, rural, builder, and development opportunities. The search and due diligence plan should be tailored to the property type.",
+            "Yes. I work across residential, commercial, rural, builder, and development opportunities. The search and due diligence plan should be tailored to the property type.",
         },
         {
           question: "What information should I bring to the first conversation?",

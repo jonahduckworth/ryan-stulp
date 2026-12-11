@@ -110,7 +110,7 @@ export function GoogleReviews() {
               Trusted by Calgary-area clients.
             </h2>
             <p className="lede">
-              Real experiences from people Ryan has helped buy, sell, and make
+              Real experiences from people I have helped buy, sell, and make
               sense of the market.
             </p>
           </div>

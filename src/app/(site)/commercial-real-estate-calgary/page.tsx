@@ -13,13 +13,13 @@ export default function CommercialRealEstatePage() {
     <ServiceDetailPage
       eyebrow="Commercial real estate in Calgary"
       title="Start with the business need, not just the building."
-      description="Ryan helps commercial buyers, sellers, business owners, builders, and developers clarify the property requirements, risks, and next steps behind a commercial real estate decision."
+      description="I help commercial buyers, sellers, business owners, builders, and developers clarify the property requirements, risks, and next steps behind a commercial real estate decision."
       serviceType="Calgary commercial real estate services"
       servicePath="/commercial-real-estate-calgary"
       introTitle="A commercial property has to work on more than paper."
       intro={[
-        "Location, access, permitted use, operating costs, physical condition, timing, and future flexibility can matter as much as the headline price. Ryan helps organize those questions before they become expensive surprises.",
-        "Every commercial transaction is different. Ryan keeps the real estate process clear and helps coordinate the right conversations with legal, financing, inspection, planning, and other professional advisors where they are needed.",
+        "Location, access, permitted use, operating costs, physical condition, timing, and future flexibility can matter as much as the headline price. I help organize those questions before they become expensive surprises.",
+        "Every commercial transaction is different. I keep the real estate process clear and help coordinate the right conversations with legal, financing, inspection, planning, and other professional advisors where they are needed.",
       ]}
       points={[
         {
@@ -47,12 +47,12 @@ export default function CommercialRealEstatePage() {
         {
           question: "Does Ryan represent commercial buyers and sellers?",
           answer:
-            "Ryan is licensed for commercial real estate in Alberta and works with commercial buyers, sellers, business owners, builders, developers, and investors. The exact scope starts with the property and business need.",
+            "Yes. I am licensed for commercial real estate in Alberta and work with commercial buyers, sellers, business owners, builders, developers, and investors. The exact scope starts with the property and business need.",
         },
         {
           question: "Can Ryan help evaluate leasing versus purchasing?",
           answer:
-            "Ryan can help compare the real estate considerations and available options. Financing, tax, accounting, and legal advice should come from the appropriate licensed professionals.",
+            "I can help compare the real estate considerations and available options. Financing, tax, accounting, and legal advice should come from the appropriate licensed professionals.",
         },
         {
           question: "When should due diligence begin?",
@@ -71,7 +71,7 @@ export default function CommercialRealEstatePage() {
           href: "/listings",
           label: "Current opportunities",
           description:
-            "Review Ryan's active, pending, and recently sold public listings.",
+            "Review my active, pending, and recently sold public listings.",
         },
       ]}
       ctaTitle="Have a commercial property or requirement to discuss?"

@@ -13,13 +13,13 @@ export default function RuralRealEstatePage() {
     <ServiceDetailPage
       eyebrow="Rural real estate near Calgary"
       title="Understand the land, systems, and lifestyle together."
-      description="Ryan helps buyers and sellers approach acreages, rural homes, land, and country properties with a clear plan for the questions that make rural real estate different."
+      description="I help buyers and sellers approach acreages, rural homes, land, and country properties with a clear plan for the questions that make rural real estate different."
       serviceType="Calgary-area rural real estate services"
       servicePath="/rural-real-estate-calgary"
       introTitle="Rural value is tied to details a city listing may never mention."
       intro={[
         "Access, water, wastewater systems, outbuildings, land use, services, maintenance, travel time, and future plans can materially change whether a rural property fits. A productive search makes those questions visible early.",
-        "Ryan helps organize the real estate process and the appropriate property-specific due diligence. Specialized conclusions about wells, septic systems, environmental conditions, land use, structures, and financing should be verified by qualified professionals.",
+        "I help organize the real estate process and the appropriate property-specific due diligence. Specialized conclusions about wells, septic systems, environmental conditions, land use, structures, and financing should be verified by qualified professionals.",
       ]}
       points={[
         {
@@ -52,12 +52,12 @@ export default function RuralRealEstatePage() {
         {
           question: "Does Ryan inspect wells, septic systems, or land?",
           answer:
-            "No. Ryan helps identify the questions and coordinate the transaction, while qualified inspectors and other specialists provide technical conclusions.",
+            "No. I help identify the questions and coordinate the transaction, while qualified inspectors and other specialists provide technical conclusions.",
         },
         {
           question: "Can Ryan help sell a rural property?",
           answer:
-            "Yes. Ryan is licensed for rural real estate in Alberta. A rural marketing plan should clearly present the land, systems, structures, access, and lifestyle details buyers need to understand.",
+            "Yes. I am licensed for rural real estate in Alberta. A rural marketing plan should clearly present the land, systems, structures, access, and lifestyle details buyers need to understand.",
         },
       ]}
       relatedLinks={[

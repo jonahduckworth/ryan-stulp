@@ -59,7 +59,7 @@ export default async function ContactPage({
       <PageHero
         eyebrow="Contact Ryan"
         title="Bring the question. Get a clear next step."
-        description="You do not need a polished plan before reaching out. Tell Ryan what you are considering, what is uncertain, and when you hope to move."
+        description="You do not need a polished plan before reaching out. Tell me what you are considering, what is uncertain, and when you hope to move."
       />
       <section className="section">
         <div className="container split-grid">

@@ -209,7 +209,7 @@ export function LeadForm({
         />
       ) : null}
       <p className="form-note field-full">
-        By submitting, you agree that Ryan may contact you about this request.
+        By submitting, you agree that I may contact you about this request.
         Your details are not added to a bulk marketing list.
       </p>
       <div className="field-full button-row">

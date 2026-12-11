@@ -92,7 +92,7 @@ export default function CalgaryAreasPage() {
       <PageHero
         eyebrow="Calgary areas and communities"
         title="Choose the trade-offs before the neighbourhood."
-        description="A good area search starts with daily life, property type, budget, travel, and future plans. Ryan helps you compare the parts of Calgary and the surrounding area that fit the decision you are actually making."
+        description="A good area search starts with daily life, property type, budget, travel, and future plans. I help you compare the parts of Calgary and the surrounding area that fit the decision you are actually making."
       />
       <section className="section">
         <div className="container intro-grid">
@@ -108,7 +108,7 @@ export default function CalgaryAreasPage() {
               maintenance.
             </p>
             <p>
-              Use these broad areas as a starting point. Ryan can then help
+              Use these broad areas as a starting point. I can then help you
               compare specific communities and properties using current market
               evidence rather than generic rankings.
             </p>
@@ -143,12 +143,12 @@ export default function CalgaryAreasPage() {
           {
             question: "Can Ryan recommend the best Calgary neighbourhood?",
             answer:
-              "Ryan can help compare communities against your budget, property needs, commute, timing, and priorities. The best fit depends on the trade-offs that matter to you.",
+              "I can help compare communities against your budget, property needs, commute, timing, and priorities. The best fit depends on the trade-offs that matter to you.",
           },
           {
             question: "Does Ryan work outside Calgary?",
             answer:
-              "Ryan works in Calgary and surrounding areas, including rural real estate. Share the specific location so he can confirm whether it fits his service area and the property need.",
+              "I work in Calgary and surrounding areas, including rural real estate. Share the specific location so I can confirm whether it fits my service area and the property need.",
           },
           {
             question: "Should I choose an area before getting pre-approved?",
