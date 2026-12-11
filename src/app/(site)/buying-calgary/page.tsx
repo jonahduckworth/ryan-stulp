@@ -90,7 +90,7 @@ export default function BuyingPage() {
         <div className="container split-grid">
           <div className="stack">
             <span className="eyebrow">Start here</span>
-            <h2 className="section-title">Tell Ryan what a good purchase looks like.</h2>
+            <h2 className="section-title">Tell me what a good purchase looks like.</h2>
             <p className="lede">
               You do not need to have everything figured out. Share what you know
               now and I can help organize the next steps.

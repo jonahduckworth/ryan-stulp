@@ -72,7 +72,7 @@ export default function AboutPage() {
         </div>
       </section>
       <CtaBand
-        title="Bring Ryan the real question, even if you are early."
+        title="Bring me the real question, even if you are early."
         label="Contact Ryan"
       />
     </>
