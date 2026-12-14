@@ -115,7 +115,7 @@ export function buildNewsletterEmail({
                 <td width="76" style="padding:22px 14px 0 0;vertical-align:top"><img src="${escapeHtml(headshotUrl)}" alt="Ryan Stulp" width="64" height="64" style="border-radius:50%;display:block;height:64px;width:64px" /></td>
                 <td style="padding:22px 0 0;vertical-align:top">
                   <p style="color:#272727;${SANS};font-size:16px;line-height:1.55;margin:0 0 10px">Questions about your own situation? Just hit reply, or call or text me. Happy to walk you through your numbers.</p>
-                  <p style="color:#111111;${SANS};font-size:16px;font-weight:700;line-height:1.4;margin:0">Ryan</p>
+                  <p style="color:#111111;${SANS};font-size:16px;font-weight:700;line-height:1.4;margin:0">Ryan Stulp</p>
                   <p style="color:#5a5a57;${SANS};font-size:14px;line-height:1.5;margin:0">REALTOR® · ${escapeHtml(identity.brokerage)}<br><a href="${escapeHtml(identity.phoneHref)}" style="color:#a9152d;text-decoration:none">${escapeHtml(identity.phoneDisplay)}</a></p>
                 </td>
               </tr>
@@ -144,7 +144,7 @@ export function buildNewsletterEmail({
     `Read the full breakdown: ${articleUrl}`,
     "",
     "Questions about your own situation? Just hit reply, or call or text me.",
-    `Ryan, ${identity.phoneDisplay}`,
+    `Ryan Stulp, ${identity.phoneDisplay}`,
     "",
     `${identity.licensedName} · ${identity.brokerage}`,
     identity.address,
