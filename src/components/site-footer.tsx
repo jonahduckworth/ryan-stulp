@@ -46,6 +46,9 @@ export function SiteFooter({ identity }: { identity: PublicSiteIdentity }) {
           <a href={SITE.linkedin} rel="noreferrer" target="_blank">
             LinkedIn
           </a>
+          <a href={SITE.instagram} rel="noreferrer" target="_blank">
+            Instagram
+          </a>
           {identity.bookingUrl ? (
             <a href={identity.bookingUrl} rel="noreferrer" target="_blank">
               Book a conversation
