@@ -40,7 +40,12 @@ export default async function HomePage() {
           telephone: identity.phoneDisplay,
           email: identity.email,
           areaServed: "Calgary and surrounding area, Alberta",
-          sameAs: [identity.facebook, SITE.linkedin, GOOGLE_REVIEW_PROFILE_URL],
+          sameAs: [
+            identity.facebook,
+            SITE.linkedin,
+            SITE.instagram,
+            GOOGLE_REVIEW_PROFILE_URL,
+          ],
           address: {
             "@type": "PostalAddress",
             streetAddress: "#375 7220 Fisher St SE",
