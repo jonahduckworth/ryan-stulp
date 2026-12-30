@@ -3,8 +3,8 @@ export const GOOGLE_REVIEW_PROFILE_URL =
 
 export const GOOGLE_REVIEW_SUMMARY = {
   rating: 4.9,
-  count: 40,
-  verifiedOn: "December 11, 2026",
+  count: 44,
+  verifiedOn: "December 30, 2026",
 } as const;
 
 /** Ryan's own count of closed deals (MLS and private sales), approved by Ryan. */

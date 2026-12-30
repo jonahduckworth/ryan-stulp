@@ -88,7 +88,7 @@ export default async function HomePage() {
                 aria-label={`${GOOGLE_REVIEW_SUMMARY.rating} out of 5 from ${GOOGLE_REVIEW_SUMMARY.count} Google reviews`}
                 data-analytics-event="google_reviews_click"
               >
-                <strong>{GOOGLE_REVIEW_SUMMARY.rating} / 5</strong>
+                <strong>{GOOGLE_REVIEW_SUMMARY.rating} / 5</strong>{" "}
                 <span>{GOOGLE_REVIEW_SUMMARY.count} Google reviews</span>
                 <span className="hero-review-link">Read reviews</span>
               </a>
